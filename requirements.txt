@@ -1,0 +1,16 @@
+# Pinned dependencies for Python 3.11.9.
+
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.2              # transitive dependency pinned for reproducibility
+scikit-learn==1.7.2
+xgboost==3.0.5
+lightgbm==4.6.0
+matplotlib==3.10.6
+seaborn==0.13.2
+openpyxl==3.1.5            # Excel engine for pandas.read_excel (.xlsx)
+psutil==7.2.2              # memory measurement in evaluation/transformer_temporal.py
+
+# Deep-learning components
+tensorflow==2.20.0         # models/03, evaluation/transformer_temporal.py (bundles Keras 3)
+torch==2.8.0               # evaluation/analysis_5_pinn_sensitivity_pytorch.py, evaluation/uq_robustness_suite.py

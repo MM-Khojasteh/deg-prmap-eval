@@ -1,0 +1,58 @@
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+
+# Data and generated outputs (raw data is not redistributed)
+data/
+results/
+plots/
+src/*.csv
+src/*_feature_names.txt
+*.xlsx
+*.xls
+*.png
+*.pdf
+
+# Python caches and build artefacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model binaries and checkpoints
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+
+# Logs, temporary files and archives
+*.log
+*.tmp
+*.bak
+*.zip
+*.rar
+*.7z
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+.idea/
+.vscode/
+*.swp
